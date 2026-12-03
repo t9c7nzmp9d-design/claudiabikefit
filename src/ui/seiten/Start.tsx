@@ -54,7 +54,7 @@ export function Start() {
         </a>
       </div>
 
-      <Karte titel="So gehst du vor">
+      <Karte titel="So gehst du vor" aktion={<a href="#/hilfe">Ausführliche Anleitung →</a>}>
         <ol class="schritte">
           <li>Rad anlegen und aktuelle Einstellungen eintragen (werden mit Datum gespeichert).</li>
           <li>Körpermaße im Rechner eingeben → Startwerte und Ist/Soll-Vergleich.</li>

@@ -18,6 +18,23 @@ Alle Daten und Videos bleiben auf dem Gerät.
 | **Ergebnis** | Wert ± Unsicherheit, Zielbereich, Ampel, Konfidenz. Empfehlungen mit Richtung und Betrag (Winkel → mm über gemessene Segmentlängen), priorisiert: Cleats → Sattelhöhe → Versatz → Neigung → Reach/Überhöhung → Cockpit, max. 2 gleichzeitig. Vorher/Nachher-Vergleich, druckbarer Bericht (PDF). |
 | **Daten** | IndexedDB, Export/Import als JSON, Videos optional speichern (Standard: aus). PWA, offline nutzbar. |
 
+## Nutzung – Vorgehensweise
+
+Grundprinzip: **messen → höchstens 1–2 Dinge ändern → testen → neu messen → vergleichen.**
+
+1. **Rad anlegen** (Typ bestimmt die Zielbereiche) und aktuelle Einstellungen eintragen – jede
+   Änderung wird mit Datum und Kommentar in der Historie gespeichert und ist umkehrbar.
+2. **Rechner:** Körpermaße und Beweglichkeit eingeben → Startwerte und Ist/Soll-Vergleich.
+3. **Messen:** Foto-Analyse (4 Standbilder) oder Video (Rollentrainer/Live oder freie Fahrt).
+   Punkte bei Bedarf per Drag-and-Drop korrigieren, im 3-Uhr-Bild kalibrieren.
+4. **Ergebnis lesen:** Ampel, ± Unsicherheit, Konfidenz, priorisierte Empfehlungen mit Betrag.
+5. **Höchstens 1–2 Änderungen** umsetzen, alten Stand markieren, in den Radeinstellungen speichern.
+6. **Testen**, dann neu messen und unter *Messungen* zwei Messungen **vergleichen**.
+7. Bericht als PDF drucken, Daten regelmäßig unter *Einstellungen* als JSON exportieren.
+
+Die ausführliche Anleitung steht in der App unter **Einstellungen → „Anleitung & Vorgehensweise"**
+(bzw. `#/hilfe`).
+
 ## Start (Entwicklung)
 
 Voraussetzung: Node.js 20 oder neuer.

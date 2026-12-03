@@ -11,6 +11,7 @@ import { Vergleich } from './seiten/Vergleich';
 import { Bericht } from './seiten/Bericht';
 import { EinstellungenSeite } from './seiten/Einstellungen';
 import { Messungen } from './seiten/Messungen';
+import { Hilfe } from './seiten/Hilfe';
 
 const NAV: { pfad: string; text: string; icon: string }[] = [
   { pfad: '', text: 'Start', icon: '⌂' },
@@ -60,6 +61,9 @@ export function App() {
       break;
     case 'bericht':
       inhalt = <Bericht id={id} />;
+      break;
+    case 'hilfe':
+      inhalt = <Hilfe />;
       break;
     case 'einstellungen':
       inhalt = <EinstellungenSeite />;

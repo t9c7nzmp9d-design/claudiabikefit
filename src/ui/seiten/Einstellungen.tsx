@@ -55,6 +55,9 @@ export function EinstellungenSeite() {
     <div class="stapel">
       <h1>Einstellungen</h1>
       {meldung && <Hinweis art={meldung.art}>{meldung.text}</Hinweis>}
+      <a class="knopf primaer gross" href="#/hilfe">
+        📖 Anleitung &amp; Vorgehensweise
+      </a>
       <Karte titel="Darstellung">
         <Segmente
           wert={app.theme}
