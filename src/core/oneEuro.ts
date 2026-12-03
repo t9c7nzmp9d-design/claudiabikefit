@@ -61,7 +61,7 @@ export class PosenFilter<K extends string> {
     for (const k of Object.keys(pose) as K[]) {
       const p = pose[k];
       if (!p) continue;
-      out[k] = { ...p, x: this.f(`${k}.x`).filter(p.x, t), y: this.f(`${k}.y`).filter(p.y, t) };
+      out[k] = { ...p, x: this.f(`${k}.x`).filter(p.x, t), y: this.f(`${k}.y`).filter(p.y, t) } as T;
     }
     return out;
   }

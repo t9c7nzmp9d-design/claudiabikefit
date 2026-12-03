@@ -131,6 +131,8 @@ export type Seite = 'links' | 'rechts';
 
 export interface MessBild {
   titel: string;
+  /** 'ut' | 'drei_uhr' | 'ot' | 'griff' */
+  position?: 'ut' | 'drei_uhr' | 'ot' | 'griff';
   dataUrl: string;
   breite: number;
   hoehe: number;
@@ -168,4 +170,8 @@ export interface Messung {
   einstellungen?: Einstellungen;
   notiz?: string;
   videoId?: string;
+  /** Winkel Schulter→Handgelenk zur Horizontalen */
+  armWinkelGrad?: number;
+  /** mm/px des Kalibrierbilds (falls kalibriert) */
+  mmProPx?: number;
 }
